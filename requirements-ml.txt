@@ -1,0 +1,5 @@
+# Only needed for DistilBERT fine-tuning (Part 2, Task 1). Use a GPU (e.g. Colab T4).
+-r requirements.txt
+torch>=2.2
+transformers>=4.40
+accelerate>=0.29

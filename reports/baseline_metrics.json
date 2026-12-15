@@ -1,0 +1,76 @@
+{
+  "category": {
+    "word": {
+      "best_params": {
+        "clf__C": "100",
+        "tfidf__ngram_range": "(1, 2)"
+      },
+      "cv_macro_f1": 0.9613,
+      "val": {
+        "accuracy": 0.9389,
+        "macro_f1": 0.9365,
+        "inference_ms_per_ticket": 0.026
+      },
+      "test": {
+        "accuracy": 0.9389,
+        "macro_f1": 0.9327,
+        "inference_ms_per_ticket": 0.024
+      },
+      "train_seconds": 3.9
+    },
+    "word+char": {
+      "best_params": {
+        "clf__C": "100"
+      },
+      "cv_macro_f1": 0.9531,
+      "val": {
+        "accuracy": 0.9389,
+        "macro_f1": 0.9365,
+        "inference_ms_per_ticket": 0.142
+      },
+      "test": {
+        "accuracy": 0.9389,
+        "macro_f1": 0.9327,
+        "inference_ms_per_ticket": 0.139
+      },
+      "train_seconds": 3.78
+    }
+  },
+  "priority": {
+    "word": {
+      "best_params": {
+        "clf__C": "1",
+        "tfidf__ngram_range": "(1, 2)"
+      },
+      "cv_macro_f1": 0.776,
+      "val": {
+        "accuracy": 0.7667,
+        "macro_f1": 0.7621,
+        "inference_ms_per_ticket": 0.025
+      },
+      "test": {
+        "accuracy": 0.75,
+        "macro_f1": 0.7454,
+        "inference_ms_per_ticket": 0.027
+      },
+      "train_seconds": 3.11
+    },
+    "word+char": {
+      "best_params": {
+        "clf__C": "1"
+      },
+      "cv_macro_f1": 0.7755,
+      "val": {
+        "accuracy": 0.7667,
+        "macro_f1": 0.7617,
+        "inference_ms_per_ticket": 0.143
+      },
+      "test": {
+        "accuracy": 0.7444,
+        "macro_f1": 0.7398,
+        "inference_ms_per_ticket": 0.145
+      },
+      "train_seconds": 4.27
+    }
+  }
+}
