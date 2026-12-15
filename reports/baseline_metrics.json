@@ -9,14 +9,14 @@
       "val": {
         "accuracy": 0.9389,
         "macro_f1": 0.9365,
-        "inference_ms_per_ticket": 0.026
+        "inference_ms_per_ticket": 0.093
       },
       "test": {
         "accuracy": 0.9389,
         "macro_f1": 0.9327,
-        "inference_ms_per_ticket": 0.024
+        "inference_ms_per_ticket": 0.126
       },
-      "train_seconds": 3.9
+      "train_seconds": 20.4
     },
     "word+char": {
       "best_params": {
@@ -26,14 +26,14 @@
       "val": {
         "accuracy": 0.9389,
         "macro_f1": 0.9365,
-        "inference_ms_per_ticket": 0.142
+        "inference_ms_per_ticket": 0.547
       },
       "test": {
         "accuracy": 0.9389,
         "macro_f1": 0.9327,
-        "inference_ms_per_ticket": 0.139
+        "inference_ms_per_ticket": 0.506
       },
-      "train_seconds": 3.78
+      "train_seconds": 7.31
     }
   },
   "priority": {
@@ -46,14 +46,14 @@
       "val": {
         "accuracy": 0.7667,
         "macro_f1": 0.7621,
-        "inference_ms_per_ticket": 0.025
+        "inference_ms_per_ticket": 0.097
       },
       "test": {
         "accuracy": 0.75,
         "macro_f1": 0.7454,
-        "inference_ms_per_ticket": 0.027
+        "inference_ms_per_ticket": 0.095
       },
-      "train_seconds": 3.11
+      "train_seconds": 4.9
     },
     "word+char": {
       "best_params": {
@@ -63,14 +63,14 @@
       "val": {
         "accuracy": 0.7667,
         "macro_f1": 0.7617,
-        "inference_ms_per_ticket": 0.143
+        "inference_ms_per_ticket": 0.774
       },
       "test": {
         "accuracy": 0.7444,
         "macro_f1": 0.7398,
-        "inference_ms_per_ticket": 0.145
+        "inference_ms_per_ticket": 0.623
       },
-      "train_seconds": 4.27
+      "train_seconds": 7.82
     }
   }
 }
